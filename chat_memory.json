@@ -1,0 +1,34 @@
+[
+    {
+        "role": "user",
+        "parts": [
+            {
+                "text": "weight loss"
+            }
+        ]
+    },
+    {
+        "role": "assistant",
+        "parts": [
+            {
+                "text": "Understood. To best assist you with your weight loss goals, I need a bit more information.\n\nFirst, what ingredients do you currently have on hand?\n\nSecond, what is your budget in Indian Rupees (Rs) for this meal?"
+            }
+        ]
+    },
+    {
+        "role": "user",
+        "parts": [
+            {
+                "text": "chia seed"
+            }
+        ]
+    },
+    {
+        "role": "assistant",
+        "parts": [
+            {
+                "text": "Understood. Based on your preference for weight loss, here is a recipe utilizing chia seeds.\n\n| Ingredients | Time | Calories |\n|------------|------|----------|\n| Chia Seeds (2 tbsp) | 5 mins | 120 |\n| Water (1 cup) | 5 mins | 0 |\n| Lemon juice (1 tbsp) | 5 mins | 5 |\n| Honey (1 tsp - optional, for taste) | 5 mins | 20 |\n\n**Instructions:**\n1. Combine chia seeds and water in a glass. Stir well to prevent clumping.\n2. Let it sit for at least 5 minutes, or until it thickens into a gel-like consistency.\n3. Stir in lemon juice and honey (if using).\n4. Consume as is or as a base for other weight-loss-friendly additions.\n\nNow, to help me plan your next meal effectively:\n\nWhat ingredients do you already have?\nWhat is your budget (Rs)?"
+            }
+        ]
+    }
+]
